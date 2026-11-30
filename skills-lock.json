@@ -3,7 +3,7 @@
   "skills": {
     "create-skill": {
       "source": "dotnet/skills",
-      "commit": "c227688ed14de4467e3e45f95dc69a94e905e219",
+      "commit": "9eaf7c5a06c28df63e70268ea9c9363c20a7ca04",
       "sourceType": "github",
       "skillPath": ".agents/skills/create-skill/SKILL.md",
       "computedHash": "c459a3f48b1422808af88637cac309aeb511c48455216d7c0a4dd256dd4cec96"
