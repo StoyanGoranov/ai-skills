@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "create-skill": {
+      "source": "dotnet/skills",
+      "commit": "9eaf7c5a06c28df63e70268ea9c9363c20a7ca04",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/create-skill/SKILL.md",
+      "computedHash": "c459a3f48b1422808af88637cac309aeb511c48455216d7c0a4dd256dd4cec96"
+    }
+  }
+}
