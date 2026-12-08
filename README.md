@@ -29,7 +29,7 @@ Use the skill name, the short Git commit hash identifying the skill version used
 
 ## Installing skills
 
-Choose a directory under `skills/` and install that entire directory using the mechanism supported by your agent platform. Do not copy only `SKILL.md`; a skill may depend on adjacent references, scripts, or assets.
+Choose a directory under `skills/` and install that entire directory using the mechanism supported by your agent platform. Do not copy only `SKILL.md`; a skill may depend on adjacent metadata, references, scripts, or assets.
 
 With the Skills CLI, use the selected skill's directory URL, replacing `SKILL_NAME`:
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learn by Doing"
+  short_description: "Learn concepts by reasoning and guided practice"
+  default_prompt: "Use $learn-by-doing to help me understand a topic through guided explanation and practice."
