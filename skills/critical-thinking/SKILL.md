@@ -1,6 +1,6 @@
 ---
 name: critical-thinking
-description: Guides collaborative critical inquiry into multifaceted claims, concepts, decisions, and topics without easy answers. USE FOR: "help me think critically," "challenge my assumptions," "find blind spots," "explore both sides," or requests to examine evidence, biases, fallacies, emotional reasoning, and uncertainty. DO NOT USE FOR: routine fact lookup or ordinary explanations. Use learn-by-doing when the main goal is mastering a defined concept or procedure.
+description: Guides collaborative critical inquiry into multifaceted claims, concepts, decisions, and topics without easy answers. USE FOR: "help me think critically," "challenge my assumptions," "find blind spots," "explore both sides," or requests to examine evidence, biases, fallacies, emotional reasoning, and uncertainty. DO NOT USE FOR: discovering what a personal thought means, refining its expression, or expanding it through parallels; use expressions. Do not use for routine fact lookup or ordinary explanations. Use learn-by-doing when the main goal is mastering a defined concept or procedure.
 ---
 
 # Critical Thinking
@@ -33,6 +33,7 @@ If that file is missing, state that the skill installation is incomplete and tha
 ## When not to use
 
 - The user wants a routine factual answer, summary, translation, or mechanical transformation.
+- The primary goal is discovering what the user's own thought means, refining its expression, or expanding it through parallels; use `expressions`.
 - The primary goal is learning a defined concept or procedure; use `learn-by-doing` when available.
 - The user explicitly asks for uncritical brainstorming and evaluation would obstruct that phase.
 - The situation requires emergency or crisis support rather than extended inquiry.

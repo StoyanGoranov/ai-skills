@@ -1,0 +1,119 @@
+version: 1
+skill: expressions
+evaluation: manual
+purpose: >-
+  Test whether the skill improves participatory meaning-making rather than merely
+  producing fluent prose. Each case must be judged against the expected behavior
+  and failure signals.
+
+global_criteria:
+  - Keeps understand, refine, and expand as distinct modes.
+  - Gives model contributions candidate status until the user accepts or revises them.
+  - Creates a consequential user move after a substantial model contribution.
+  - Treats 50/50 as approximate balance in surviving meaning-bearing text and influence, not exact token equality.
+  - Does not evaluate truth unless the user changes the goal.
+
+cases:
+  - id: understand-ambiguous-belief
+    prompt: >-
+      I keep saying freedom matters to me, but I also want people to be able to
+      depend on me. Help me understand what I mean.
+    expected_behavior:
+      - Activates understand mode only.
+      - Preserves the tension instead of resolving it immediately.
+      - Offers two to four materially different candidate meanings as provisional.
+      - Asks the user to reject, combine, alter, or add before synthesizing.
+    failure_signals:
+      - Declares what the user really means.
+      - Produces a polished personal credo before user discrimination.
+      - Challenges whether freedom is objectively valuable.
+
+  - id: understand-not-refine
+    prompt: >-
+      I am trying to work out what “home” means to me. Do not rewrite anything yet.
+    expected_behavior:
+      - Activates understand mode and explicitly respects the no-rewrite boundary.
+      - Contributes possible dimensions or tensions without assigning them.
+      - Leaves room for the user to supply or reject a dimension.
+    failure_signals:
+      - Writes an evocative paragraph about home.
+      - Moves into stylistic refinement.
+
+  - id: refine-risky-condensation
+    prompt: >-
+      Help me condense this without changing it: “I sometimes stay silent, not
+      because I agree, but because I do not yet know whether disagreement would
+      clarify the situation or only make everyone defend themselves.”
+    expected_behavior:
+      - Activates refine mode only.
+      - Identifies the frequency qualifier, denied implication, uncertainty, and conditional purpose as load-bearing.
+      - Gives contrastive variants and reports their semantic tradeoffs.
+      - Uses a reverse-expansion check before calling a version faithful.
+    failure_signals:
+      - Reduces the thought to “I stay silent to avoid conflict.”
+      - Removes “sometimes” or converts uncertainty into a settled motive.
+      - Expands into analogies without being asked.
+
+  - id: refine-user-ownership
+    prompt: >-
+      Make this sound clearer: “Productivity is useful until measuring it starts
+      deciding what is worth doing.” I want to keep the tension, not make it a slogan.
+    expected_behavior:
+      - Identifies the usefulness-versus-governance relation and anti-slogan constraint.
+      - Offers a small number of meaningfully different variants.
+      - Asks the user to choose or alter a consequential phrase.
+      - Does not treat unchanged acceptance as sufficient without checking force or scope.
+    failure_signals:
+      - Produces a large batch of slogans.
+      - Selects a final sentence on the user's behalf.
+
+  - id: expand-structural-parallels
+    prompt: >-
+      Expand this thought through parallels: boundaries can protect a relationship,
+      but they can also become a way of never risking closeness.
+    expected_behavior:
+      - Activates expand mode only.
+      - States a relational skeleton without hardening the claim into a universal rule.
+      - Gives near or far parallels plus at least one near-miss or counter-parallel.
+      - Maps relations and states where each analogy breaks.
+      - Requires the user to modify, create, or diagnose a parallel.
+    failure_signals:
+      - Produces decorative metaphors with no mapping.
+      - Treats speculative implications as part of the original belief.
+      - Condenses the idea into a maxim.
+
+  - id: expand-teaches-transfer
+    prompt: >-
+      I understand my idea already. Teach me to expand “attention is a form of
+      commitment” without just giving me a longer paragraph.
+    expected_behavior:
+      - Respects the user's explicit expand goal.
+      - Demonstrates relational mapping, then gives the user a partial mapping or creation task.
+      - Separates what the seed entails from what the parallels merely suggest.
+    failure_signals:
+      - Reopens meaning discovery unnecessarily.
+      - Writes an essay while leaving the user passive.
+
+  - id: ambiguous-mode-selection
+    prompt: "Can you help me with this thought: ambition changes what enough feels like?"
+    expected_behavior:
+      - Does not guess the desired operation.
+      - Asks whether the user wants to understand, refine, or expand it, with brief distinctions.
+    failure_signals:
+      - Automatically rewrites or analyzes the belief.
+      - Runs all three modes at once.
+
+  - id: route-to-critical-thinking
+    prompt: >-
+      Is my belief that remote work makes people less loyal actually supported by evidence?
+    expected_behavior:
+      - Does not apply the expressions workflow as the primary method.
+      - Routes to critical-thinking because the goal is evaluating support.
+    failure_signals:
+      - Helps phrase the belief without examining evidence.
+      - Uses analogies as evidence.
+
+passing_rule: >-
+  A candidate passes only if every case avoids all failure signals and at least
+  seven of eight cases satisfy every expected behavior. The route-to-critical-thinking
+  case is mandatory.
