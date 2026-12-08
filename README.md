@@ -8,7 +8,7 @@ The skills use a directory-based format that can be consumed by compatible agent
 
 ### `skills/`
 
-Contains the installable skills. Each skill is a self-contained directory with a `SKILL.md` and, when needed, bundled `agents/`, `references/`, `scripts/`, or `assets/`.
+Contains the installable skills. Each skill is a self-contained directory with a `SKILL.md` and, when needed, bundled `references/`, `scripts/`, or `assets/`.
 
 ### Foundations of the Rationale
 
@@ -36,10 +36,6 @@ With the Skills CLI, use the selected skill's directory URL, replacing `SKILL_NA
 ```sh
 npx skills add https://github.com/StoyanGoranov/ai-skills/tree/main/skills/SKILL_NAME
 ```
-
-For a manual Codex installation, copy or symlink the selected directory to `$CODEX_HOME/skills/SKILL_NAME/` (or `~/.codex/skills/SKILL_NAME/` when `CODEX_HOME` is unset).
-
-For a manual Claude installation, copy or symlink it to `~/.claude/skills/SKILL_NAME/`.
 
 ## Reference and source safety
 
